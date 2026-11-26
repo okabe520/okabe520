@@ -21,6 +21,10 @@ STM32F407 firmware for a DC motor-control prototype. The Keil MDK project includ
 
 ## Personal & Creative Projects
 
+### [Personal Inventory Manager](https://github.com/okabe520/personal-inventory-manager)
+
+A self-hosted tool for cataloging collections, listing items for sale, and tracking completed sales. It supports search, pricing, and a mobile-friendly interface.
+
 ### [GameTierList](https://github.com/okabe520/GameTierList)
 
 I built a local tool for ranking the games I played over the year. Search for covers, add them to a five-tier board, and share a PNG. The browser saves progress and supports JSON backup.
