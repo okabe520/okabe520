@@ -1,26 +1,43 @@
-# Yuncong Huang
+![Yuncong Huang — Power & Energy Systems, Optimization, Data & Machine Learning](assets/profile-banner.svg)
 
-**Power & Energy Systems · Optimization · Data & Machine Learning**
+I’m an M.S. Electrical and Computer Engineering student at **The University of Texas at Austin**, specializing in **Power Electronics and Power Systems (PEPS)**. I enjoy turning research ideas into working systems, and everyday interests into useful tools.
 
-M.S. Electrical and Computer Engineering student at **The University of Texas at Austin**, specializing in the **Power Electronics and Power Systems (PEPS)** track.
+## Research & Engineering
 
-I work on optimization and data-driven methods for power and energy systems, with additional experience in control, power electronics, embedded systems, and software engineering.
+### [Post-Disaster Grid Restoration](https://github.com/okabe520/post-disaster-grid-restoration)
 
-## Selected Projects
+Undergraduate thesis project on using dynamic prices to coordinate mobile storage and EV fleets after a disaster. I built a MATLAB–Python closed loop that connects multi-agent reinforcement learning, hourly feeder dispatch, and NSGA-III price search. The repository includes IEEE 33-bus typhoon and IEEE 69-bus cold-snap case studies, pretrained policies, and saved results.
 
-- **[electricity-forecasting](https://github.com/okabe520/electricity-forecasting)** — Spanish electricity load and price forecasting with CatBoost, LightGBM, and residual learning; reduced load MAE by 16.1% versus a published clustered LSTM implementation and price MAE by 15.5% versus a published CatBoost implementation.
-- **[DC-Motor](https://github.com/okabe520/DC-Motor)** — STM32F407 motor-control prototype integrating complementary PWM, ADC sensing, UART telemetry, TFT LCD monitoring, and experimental PID-control logic.
-- **[retro-video-fx](https://github.com/okabe520/retro-video-fx)** — Local Python/OpenCV video-effects utility with CLI and Tkinter interfaces for configurable retro visual processing.
+### [Electricity Forecasting](https://github.com/okabe520/electricity-forecasting)
 
-## Focus Areas
+Load and price forecasting on the Spanish electricity market with separate evaluation protocols for each target.
 
-- **Power & Energy Systems** — grid resilience, distributed energy resources, and system operation
-- **Optimization** — mathematical programming and decision-making for constrained energy systems
-- **Data & Machine Learning** — energy forecasting and data-driven modeling
-- **Control & Embedded Systems** — feedback control, power-electronic systems, and microcontroller implementation
+- **Load:** 16.1% lower MAE on the 24-hour output task versus a locally retrained implementation of a published clustered LSTM.
+- **Price:** 15.5% lower MAE on the rolling one-hour-ahead task versus a reconstructed CatBoost level baseline under the same input set and tuning budget.
 
-## Tools
+### [DC Motor Control](https://github.com/okabe520/DC-Motor)
 
-**Power & Optimization:** MATLAB, Simulink, YALMIP, Gurobi  
-**Data & ML:** Python, pandas, scikit-learn, PyTorch, CatBoost, LightGBM  
-**Embedded & Control:** C, STM32, ESP32, PID control
+STM32F407 firmware for a DC motor-control prototype. The Keil MDK project includes C source for complementary PWM, ADC sensing, UART telemetry, and experimental PID control.
+
+## Personal & Creative Projects
+
+### [GameTierList](https://github.com/okabe520/GameTierList-public)
+
+I built a local tool for ranking the games I played over the year. Search for covers, add them to a five-tier board, and share a PNG. The browser saves progress and supports JSON backup.
+
+### [Retro Video FX](https://github.com/okabe520/retro-video-fx)
+
+A local Python and OpenCV tool for configurable retro video effects, with both a command-line workflow and a Tkinter interface.
+
+## Tools I work with
+
+[![MATLAB, Python, PyTorch, scikit-learn, C, Flask and Git](https://skillicons.dev/icons?i=matlab,py,pytorch,sklearn,c,flask,git&perline=7)](https://github.com/tandpfun/skill-icons)
+
+| Area | Tools |
+| --- | --- |
+| Power, optimization & simulation | MATLAB, Simulink, YALMIP, Gurobi |
+| Data & machine learning | Python, pandas, scikit-learn, PyTorch, CatBoost, LightGBM |
+| Control & embedded | C, STM32, Keil MDK, ESP32 |
+| Software & creative tools | Flask, OpenCV, Tkinter, Git |
+
+Away from the grid, I enjoy gaming, anime, and learning Japanese.
