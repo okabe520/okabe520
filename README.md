@@ -1,4 +1,4 @@
-![Yuncong Huang — Power & Energy Systems, Optimization, Data & Machine Learning](assets/profile-banner.svg)
+![Yuncong Huang — Power & Energy Systems, Optimization, Data & Machine Learning](assets/profile-banner-waving.svg)
 
 I’m an M.S. Electrical and Computer Engineering student at **The University of Texas at Austin**, specializing in **Power Electronics and Power Systems (PEPS)**. I enjoy turning research ideas into working systems, and everyday interests into useful tools.
 
