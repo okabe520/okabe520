@@ -21,7 +21,7 @@ STM32F407 firmware for a DC motor-control prototype. The Keil MDK project includ
 
 ## Personal & Creative Projects
 
-### [GameTierList](https://github.com/okabe520/GameTierList-public)
+### [GameTierList](https://github.com/okabe520/GameTierList)
 
 I built a local tool for ranking the games I played over the year. Search for covers, add them to a five-tier board, and share a PNG. The browser saves progress and supports JSON backup.
 
