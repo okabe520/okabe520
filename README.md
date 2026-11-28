@@ -21,9 +21,9 @@ STM32F407 firmware for a DC motor-control prototype. The Keil MDK project includ
 
 ## Personal & Creative Projects
 
-### [Smart Planner](https://github.com/okabe520/smart-planner-next)
+### [Smart Planner](https://github.com/okabe520/smart-planner)
 
-An offline-first planner for Web/PWA and Android. It schedules tasks around deadlines, dependencies and fixed events, then previews changes when the plan needs to move.
+An offline-first planner for Web/PWA and Android. It schedules tasks around deadlines, dependencies and fixed events, then previews changes when the plan needs to move. [Web app](https://okabe520.github.io/smart-planner/) · [Android APK](https://github.com/okabe520/smart-planner/releases/download/v1.0.0/Smart-Planner-v1.0.0.apk).
 
 ### [Personal Inventory Manager](https://github.com/okabe520/personal-inventory-manager)
 
