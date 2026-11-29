@@ -31,7 +31,7 @@ A self-hosted tool for cataloging collections, listing items for sale, and track
 
 ### [GameTierList](https://github.com/okabe520/GameTierList)
 
-I built a local tool for ranking the games I played over the year. Search for covers, add them to a five-tier board, and share a PNG. The browser saves progress and supports JSON backup.
+An annual game-ranking community for friends. Build a five-tier board with cover search, keep each year with automatic cloud saving, and share selected rankings with signed-in members.
 
 ### [Retro Video FX](https://github.com/okabe520/retro-video-fx)
 
