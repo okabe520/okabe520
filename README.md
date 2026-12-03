@@ -1,6 +1,6 @@
 ![Yuncong Huang — Power & Energy Systems, Optimization, Data & Machine Learning](assets/profile-banner-waving.svg)
 
-I’m an M.S. Electrical and Computer Engineering student at **The University of Texas at Austin**, specializing in **Power Electronics and Power Systems (PEPS)**. I enjoy turning research ideas into working systems, and everyday interests into useful tools.
+I’m an M.S. Electrical and Computer Engineering student at **The University of Texas at Austin**, specializing in **Power Electronics and Power Systems (PEPS)**. I build models for grid operation and electricity forecasting, and turn everyday needs into software.
 
 ## Research & Engineering
 
@@ -17,13 +17,13 @@ Load and price forecasting on the Spanish electricity market with separate evalu
 
 ### [DC Motor Control](https://github.com/okabe520/DC-Motor)
 
-STM32F407 firmware for a DC motor-control prototype. The Keil MDK project includes C source for complementary PWM, ADC sensing, UART telemetry, and experimental PID control.
+STM32F407 firmware for a DC motor-control prototype. The firmware source snapshot covers complementary PWM, ADC sensing, UART telemetry, and experimental PID logic.
 
 ## Personal & Creative Projects
 
 ### [Smart Planner](https://github.com/okabe520/smart-planner)
 
-An offline-first planner for Web/PWA and Android. It schedules tasks around deadlines, dependencies and fixed events, then previews changes when the plan needs to move. [Web app](https://okabe520.github.io/smart-planner/) · [Android APK](https://github.com/okabe520/smart-planner/releases/download/v1.0.0/Smart-Planner-v1.0.0.apk).
+An offline-first planner for Web/PWA and Android. It schedules tasks around deadlines, dependencies and fixed events, then previews changes when the plan needs to move. The scheduler is checked against exact solutions on 21 small cases. [Web app](https://okabe520.github.io/smart-planner/) · [Android APK](https://github.com/okabe520/smart-planner/releases/download/v1.0.0/Smart-Planner-v1.0.0.apk).
 
 ### [Personal Inventory Manager](https://github.com/okabe520/personal-inventory-manager)
 
