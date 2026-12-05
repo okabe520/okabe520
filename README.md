@@ -1,6 +1,6 @@
 ![Yuncong Huang — Power & Energy Systems, Optimization, Data & Machine Learning](assets/profile-banner-waving.svg)
 
-I’m an M.S. Electrical and Computer Engineering student at **The University of Texas at Austin**, specializing in **Power Electronics and Power Systems (PEPS)**. I build models for grid operation and electricity forecasting, and turn everyday needs into software.
+I’m an M.S. Electrical and Computer Engineering student at **The University of Texas at Austin**, specializing in **Power Electronics and Power Systems (PEPS)**. My engineering work spans distribution-grid restoration, load and price forecasting, and power-electronics modeling and validation.
 
 ## Research & Engineering
 
@@ -21,7 +21,7 @@ Reproduced a DC-link overvoltage trip before a high-inertia load stopped in a sw
 
 ### [DC Motor Control](https://github.com/okabe520/DC-Motor)
 
-STM32F407 firmware for a DC motor-control prototype. The firmware source snapshot covers complementary PWM, ADC sensing, UART telemetry, and experimental PID logic.
+STM32F407 coursework firmware covering complementary PWM, ADC sensing, UART telemetry, and experimental PID logic. This embedded lab is a separate project from the hand-wound motor hardware build on my résumé.
 
 ## Personal & Creative Projects
 
