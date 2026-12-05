@@ -15,6 +15,10 @@ Load and price forecasting on the Spanish electricity market with separate evalu
 - **Load:** 16.1% lower MAE on the 24-hour output task versus a locally retrained implementation of a published clustered LSTM.
 - **Price:** 15.5% lower MAE on the rolling one-hour-ahead task versus a reconstructed CatBoost level baseline under the same input set and tuning budget.
 
+### [Siemens SIMOTICS | Regenerative Braking](https://github.com/okabe520/simotics-regenerative-braking)
+
+Reproduced a DC-link overvoltage trip before a high-inertia load stopped in a switching-level Simulink drive model. Voltage feedback kept the drive online through a controlled stop and cut stopping time from **2.49 s to 1.90 s** on the same brake hardware. [Waveforms and reproduction steps](https://github.com/okabe520/simotics-regenerative-braking#readme)
+
 ### [DC Motor Control](https://github.com/okabe520/DC-Motor)
 
 STM32F407 firmware for a DC motor-control prototype. The firmware source snapshot covers complementary PWM, ADC sensing, UART telemetry, and experimental PID logic.
