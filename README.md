@@ -8,6 +8,15 @@ I’m an M.S. Electrical and Computer Engineering student at **The University of
 
 Undergraduate thesis project on using dynamic prices to coordinate mobile storage and EV fleets after a disaster. I built a MATLAB–Python closed loop that connects multi-agent reinforcement learning, hourly feeder dispatch, and NSGA-III price search. The repository includes IEEE 33-bus typhoon and IEEE 69-bus cold-snap case studies, pretrained policies, and saved results.
 
+### [VelaGrid — Residential Thermal Flexibility & Virtual Power Plant](https://github.com/okabe520/cold-snap-heat-pump-vpp/tree/research/individual-comfort-preferences)
+
+- Harnessed building thermal inertia to cut heating electricity use by 5% across 180 homes in a cold-snap simulation, with only 0.39°C average indoor temperature deviation.
+- Eliminated 44 kW of in-event load rebound with an aggregate power cap in network-constrained dispatch, increasing customer compensation by just 0.12%.
+
+### [MIND Research — Neural Recommendation Optimization](https://github.com/okabe520/MIND-Research/tree/main/CEP%20Research)
+
+- Improved all four UniTRec ranking metrics without retraining through lightweight reranking, achieving up to a 0.196-percentage-point gain in nDCG@10.
+
 ### [Electricity Forecasting](https://github.com/okabe520/electricity-forecasting)
 
 Load and price forecasting on the Spanish electricity market with separate evaluation protocols for each target.
